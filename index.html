@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>海航顺心卡邀请码 - 出售者列表</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Helvetica Neue', sans-serif;
+      background: #f5f5f5;
+      color: #333;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #eee;
+      padding: 20px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    header h1 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ff2442;
+    }
+
+    .badge {
+      background: #ff2442;
+      color: #fff;
+      border-radius: 20px;
+      padding: 2px 10px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      font-size: 12px;
+      color: #999;
+      margin-left: auto;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+      transition: transform 0.15s, box-shadow 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    }
+
+    .user-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #eee;
+      flex-shrink: 0;
+    }
+
+    .avatar-fallback {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff2442, #ff6b6b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .user-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .user-name {
+      font-size: 15px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .user-id {
+      font-size: 11px;
+      color: #999;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .price-tag {
+      font-size: 22px;
+      font-weight: 800;
+      color: #ff2442;
+      line-height: 1;
+    }
+
+    .price-tag span {
+      font-size: 13px;
+      font-weight: 500;
+      color: #999;
+      margin-left: 2px;
+    }
+
+    .comment {
+      font-size: 12px;
+      color: #666;
+      line-height: 1.6;
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 10px 12px;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+    }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      flex: 1;
+      padding: 9px 0;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: opacity 0.15s;
+      display: block;
+    }
+
+    .btn:hover { opacity: 0.85; }
+
+    .btn-primary {
+      background: #ff2442;
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: #fff3f5;
+      color: #ff2442;
+      border: 1px solid #ffccd4;
+    }
+
+    .rank-badge {
+      position: absolute;
+      top: -6px;
+      left: -6px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+    }
+
+    .rank-1 { background: #f5a623; }
+    .rank-2 { background: #9b9b9b; }
+    .rank-3 { background: #c05c1e; }
+    .rank-n { background: #ccc; color: #666; }
+
+    .card-wrap {
+      position: relative;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 80px 20px;
+      color: #999;
+    }
+
+    .empty .icon { font-size: 48px; margin-bottom: 12px; }
+    .empty p { font-size: 15px; }
+
+    footer {
+      text-align: center;
+      padding: 32px 16px;
+      font-size: 12px;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>海航顺心卡邀请码</h1>
+  <span class="badge" id="count">0 人</span>
+  <span class="subtitle">按报价从高到低排列 · 来自小红书评论区</span>
+</header>
+
+<main>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>数据来源：小红书公开评论区 · 请通过小红书官方渠道私信联系</footer>
+
+<script>
+// ── 数据注入 ── (build 阶段替换此处)
+const SELLERS_DATA = [
+  {
+    "userId": "5e2b3c4d5f6a7b8c9d0e1f2a",
+    "userName": "大头熊不睡觉",
+    "avatarUrl": "",
+    "price": 88,
+    "comment": "顺心卡邀请码出一张，原价88，秒出，需要的私信。亲测有效，当天到账里程。",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/5e2b3c4d5f6a7b8c9d0e1f2a",
+    "dmUrl": "https://www.xiaohongshu.com/user/profile/5e2b3c4d5f6a7b8c9d0e1f2a"
+  },
+  {
+    "userId": "6a1b2c3d4e5f6a7b8c9d0e1f",
+    "userName": "旅行攻略小达人",
+    "avatarUrl": "",
+    "price": 68,
+    "comment": "有海航顺心联名卡邀请码，¥68出，开卡可得5000里程，感兴趣私信我。",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/6a1b2c3d4e5f6a7b8c9d0e1f",
+    "dmUrl": "https://www.xiaohongshu.com/user/profile/6a1b2c3d4e5f6a7b8c9d0e1f"
+  },
+  {
+    "userId": "7b2c3d4e5f6a7b8c9d0e1f2b",
+    "userName": "飞行常旅客Leo",
+    "avatarUrl": "",
+    "price": 60,
+    "comment": "顺心卡出码，60元包邮，送里程5000。用了我的码你也能帮我积累里程~私聊。",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/7b2c3d4e5f6a7b8c9d0e1f2b",
+    "dmUrl": "https://www.xiaohongshu.com/user/profile/7b2c3d4e5f6a7b8c9d0e1f2b"
+  },
+  {
+    "userId": "8c3d4e5f6a7b8c9d0e1f2c3d",
+    "userName": "薅羊毛小分队",
+    "avatarUrl": "",
+    "price": 50,
+    "comment": "海航顺心卡邀请码，50一张。有码求码！互惠互利，有需要的私信！",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/8c3d4e5f6a7b8c9d0e1f2c3d",
+    "dmUrl": "https://www.xiaohongshu.com/user/profile/8c3d4e5f6a7b8c9d0e1f2c3d"
+  },
+  {
+    "userId": "9d4e5f6a7b8c9d0e1f2c3d4e",
+    "userName": "积分兑换达人",
+    "avatarUrl": "",
+    "price": 45,
+    "comment": "顺心联名卡激活码出售，45元，秒发。开卡立享5000航空里程，欢迎私信咨询。",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/9d4e5f6a7b8c9d0e1f2c3d4e",
+    "dmUrl": "https://www.xiaohongshu.com/user/profile/9d4e5f6a7b8c9d0e1f2c3d4e"
+  },
+  {
+    "userId": "ae5f6a7b8c9d0e1f2c3d4e5f",
+    "userName": "里程攒攒攒",
+    "avatarUrl": "",
+    "price": 38,
+    "comment": "顺心卡邀请链接，38转让，开卡可得5000里程。用完即止，需要快来哦！",
+    "profileUrl": "https://www.xiaohongshu.com/user/profile/ae5f6a7b8c9d0e1f2c3d4e5f",
+    "dmUrl": "https://www.xiaohongshu.com/user/profile/ae5f6a7b8c9d0e1f2c3d4e5f"
+  }
+];
+// ── end ──
+
+function buildCard(seller, index) {
+  const rankClass = index === 0 ? 'rank-1' : index === 1 ? 'rank-2' : index === 2 ? 'rank-3' : 'rank-n';
+  const avatarHtml = seller.avatarUrl
+    ? `<img class="avatar" src="${escHtml(seller.avatarUrl)}" alt="avatar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`
+    : '';
+  const fallbackLetter = (seller.userName || 'U').charAt(0).toUpperCase();
+
+  return `
+    <div class="card-wrap">
+      <span class="rank-badge ${rankClass}">${index + 1}</span>
+      <div class="card">
+        <div class="user-row">
+          ${avatarHtml}
+          <div class="avatar-fallback" ${seller.avatarUrl ? 'style="display:none"' : ''}>${fallbackLetter}</div>
+          <div class="user-info">
+            <div class="user-name">${escHtml(seller.userName || '小红书用户')}</div>
+            <div class="user-id">ID: ${escHtml(seller.userId)}</div>
+          </div>
+          <div class="price-tag">¥${seller.price}<span>元</span></div>
+        </div>
+        ${seller.comment ? `<div class="comment">${escHtml(seller.comment)}</div>` : ''}
+        <div class="actions">
+          <a class="btn btn-primary" href="${escHtml(seller.profileUrl)}" target="_blank" rel="noopener">查看主页</a>
+          <a class="btn btn-secondary" href="${escHtml(seller.dmUrl)}" target="_blank" rel="noopener">发私信</a>
+        </div>
+      </div>
+    </div>`;
+}
+
+function escHtml(s) {
+  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function render(data) {
+  const grid = document.getElementById('grid');
+  document.getElementById('count').textContent = data.length + ' 人';
+  if (!data.length) {
+    grid.innerHTML = '<div class="empty"><div class="icon">🔍</div><p>暂未找到出售邀请码的用户</p></div>';
+    return;
+  }
+  grid.innerHTML = data.map((s, i) => buildCard(s, i)).join('');
+}
+
+render(SELLERS_DATA);
+</script>
+</body>
+</html>
